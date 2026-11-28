@@ -23,6 +23,30 @@ jobs:
             dist/github-snake.svg?color_snake=#ffd166&color_dots=#2a1f2e,#5b2a4f,#904e95,#d0647a,#f2a37a
             dist/github-snake-dark.svg?color_snake=#ffd166&color_dots=#2a1f2e,#5b2a4f,#904e95,#d0647a,#f2a37a
 
+      - name: Add month labels above the grid
+        run: |
+          python3 - <<'EOF'
+          import datetime, glob, re
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          last_sunday = today - datetime.timedelta(days=(today.weekday() + 1) % 7)
+          for path in glob.glob('dist/*.svg'):
+              s = open(path, encoding='utf-8').read()
+              xs = sorted({int(x) for x in re.findall(r'<rect class="c[^"]*" x="(\d+)"', s)})
+              n = len(xs)
+              labels, prev_month, prev_col = [], None, -10
+              for i, x in enumerate(xs):
+                  d = last_sunday - datetime.timedelta(weeks=n - 1 - i)
+                  if d.month != prev_month:
+                      if i > 0 and i - prev_col >= 3:
+                          labels.append(f'<text class="month" x="{x}" y="-8">{d.strftime("%b")}</text>')
+                          prev_col = i
+                      prev_month = d.month
+              style = '<style>.month{font:10px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e}</style>'
+              s = s.replace('</svg>', style + ''.join(labels) + '</svg>')
+              open(path, 'w', encoding='utf-8').write(s)
+              print(path, len(labels), 'month labels')
+          EOF
+
       - name: Push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
