@@ -17,10 +17,12 @@ M.S. student in Physics at **National Taiwan University**, passionate about data
 
 ## 🐍 Contribution Snake
 
+Contributions over the past 12 months.
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake-dark.svg?v=sunset" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg?v=sunset" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg?v=sunset" />
 </picture>
 
 <sub>Public repositories only. Contribution snake refreshed daily.</sub>

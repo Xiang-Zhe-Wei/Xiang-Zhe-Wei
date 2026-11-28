@@ -17,10 +17,12 @@
 
 ## 🐍 貢獻貪食蛇
 
+過去一年的貢獻紀錄。
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake-dark.svg?v=sunset" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg?v=sunset" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg?v=sunset" />
 </picture>
 
 <sub>僅統計公開 repo。貢獻貪食蛇每天自動更新。</sub>
