@@ -23,7 +23,7 @@ jobs:
             dist/github-snake.svg?color_snake=#ffd166&color_dots=#2a1f2e,#5b2a4f,#904e95,#d0647a,#f2a37a
             dist/github-snake-dark.svg?color_snake=#ffd166&color_dots=#2a1f2e,#5b2a4f,#904e95,#d0647a,#f2a37a
 
-      - name: Add month labels above the grid
+      - name: Add month and weekday labels
         run: |
           # snk 是 Docker action，產生的檔案屬於 root，先改回目前使用者才能寫入
           sudo chown -R "$(id -u):$(id -g)" dist
@@ -44,6 +44,11 @@ jobs:
                           prev_col = i
                       prev_month = d.month
               style = '<style>.month{font:10px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e}</style>'
+              m = re.search(r'viewBox="(-?[\d.]+) (-?[\d.]+) ([\d.]+) ([\d.]+)" width="([\d.]+)"', s)
+              x0, y0, w, h, W = map(float, m.groups())
+              s = s.replace(m.group(0), f'viewBox="{x0-24:g} {y0:g} {w+24:g} {h:g}" width="{W+24:g}"', 1)
+              for r, day in [(1, 'Mon'), (3, 'Wed'), (5, 'Fri')]:
+                  labels.append(f'<text class="month" x="-6" y="{2 + 16 * r + 10}" text-anchor="end">{day}</text>')
               s = s.replace('</svg>', style + ''.join(labels) + '</svg>')
               open(path, 'w', encoding='utf-8').write(s)
               print(path, len(labels), 'month labels')
