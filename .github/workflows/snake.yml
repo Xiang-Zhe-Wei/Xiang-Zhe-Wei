@@ -25,6 +25,8 @@ jobs:
 
       - name: Add month labels above the grid
         run: |
+          # snk 是 Docker action，產生的檔案屬於 root，先改回目前使用者才能寫入
+          sudo chown -R "$(id -u):$(id -g)" dist
           python3 - <<'EOF'
           import datetime, glob, re
           today = datetime.datetime.now(datetime.timezone.utc).date()
