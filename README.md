@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Xiang-Zhe Wei 👋
 
-<!--
-**Xiang-Zhe-Wei/Xiang-Zhe-Wei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**English** · [中文](README-zh.md)
 
-Here are some ideas to get you started:
+M.S. student in Physics at **National Taiwan University**, passionate about data science and continuously learning a wide range of related skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.S. in Electrophysics, **National Yang Ming Chiao Tung University (NYCU)**
+- 🎓 M.S. student in Physics, **National Taiwan University (NTU)**
+
+## 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
+## 📊 Most Used Languages
+
+<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xiang-Zhe-Wei&layout=compact&hide_border=true&bg_color=30,e96443,904e95&title_color=ffffff&text_color=ffffff" />
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Xiang-Zhe-Wei/Xiang-Zhe-Wei/output/github-snake.svg" />
+</picture>
